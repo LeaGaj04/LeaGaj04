@@ -15,7 +15,7 @@
     </td>
   </tr>
 </table>
----
+
 <img src=".github/workflows/linea-roja.svg" width="100%" alt="Línea animada">
 
 ## Tecnologías y Herramientas
