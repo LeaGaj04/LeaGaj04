@@ -15,11 +15,6 @@
     </td>
   </tr>
 </table>
-
-* 💻 Actualmente enfocado en la creación de aplicaciones web dinámicas con **JavaScript**, **React** y **Astro**.
-* 💻 Detallista con la estética visual, las animaciones y la experiencia de usuario (UX).
-* 💻 En mis tiempos libres, diseño mecánicas de juego y experimento con motores de desarrollo.
-
 ---
 <img src=".github/workflows/linea-roja.svg" width="100%" alt="Línea animada">
 
